@@ -1,4 +1,4 @@
-# agent-skill
+# Agent Skill
 
 Collection of practical, token-efficient skills for AI coding agents (Antigravity, Claude Code, Cursor, Codex, etc.).
 
