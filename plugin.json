@@ -1,0 +1,13 @@
+{
+  "name": "agent-skill",
+  "displayName": "Agent Skill",
+  "version": "1.0.0",
+  "description": "Collection of practical, token-efficient agent skills for project setup and developer workflows (includes setup-rules).",
+  "author": "Liam",
+  "repository": "https://github.com/longnguyen97-full/agent-skill",
+  "suggestedPrompts": [
+    "/setup-rules",
+    "Scan this workspace and generate spec.md and .agents/rules/",
+    "Set up tailored project rules for this repository"
+  ]
+}
